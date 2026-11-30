@@ -21,7 +21,7 @@ Over the past several months, I have been reading about how other educators are 
 
 ## From implementation to specification
 
-Brown University is experimenting with an interesting approach to computing education. Its computer science faculty have been exploring how AI coding agents can be integrated into software development and introductory programming. Their work on [teaching novice computing and programming in the agentic AI era](https://static.cs.brown.edu/~sk/Publications/Papers/Published/fkl-teach-nov-agentic-ai-era/) and [introductory course design](https://cs.brown.edu/courses/csci0111e/fall26/course-design.html) offers an example of this transition.
+Brown University is experimenting with an interesting approach to computing education. Its computer science faculty have been exploring how AI coding agents can be integrated into software development and introductory programming. Their work on [teaching novice computing and programming in the agentic AI era](https://cs.brown.edu/people/sk/Publications/Papers/Published/fkl-teach-nov-agentic-ai-era/) and [introductory course design](https://cs.brown.edu/courses/csci0111e/fall26/course-design.html) offers an example of this transition.
 
 Rather than abandoning programming fundamentals, this approach shifts greater attention toward software specification, testing, code auditing, and the ability to defend design decisions. Students learn not only how to write programs but also how to describe what a program should accomplish and establish whether it actually does so.
 
@@ -69,7 +69,7 @@ We say that we teach critical thinking, yet frequently grade students on procedu
 
 AI gives us an opportunity, and perhaps an obligation, to reconsider these practices.
 
-This does not mean that students no longer need to learn mathematics or programming. A [2025 field experiment on high school mathematics learning](https://doi.org/10.1073/pnas.2422633122) found that AI assistance without appropriate guardrails could improve immediate task performance while undermining subsequent independent learning.
+This does not mean that students no longer need to learn mathematics or programming. A [2025 field experiment on high school mathematics learning](https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/) found that AI assistance without appropriate guardrails could improve immediate task performance while undermining subsequent independent learning.
 
 Foundational knowledge remains essential. Without it, students may become capable of producing sophisticated outputs without being capable of recognizing their flaws.
 
