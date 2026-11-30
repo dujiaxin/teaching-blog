@@ -30,6 +30,4 @@ Articles are ordinary Markdown with YAML metadata, which many publishing tools s
 
 ## Analytics
 
-Google Analytics 4 is configured with measurement ID `G-CBKKYLR87W` on the homepage and Markdown article pages. After publishing, use the associated Google Analytics property to see page views, approximate visitor locations, and traffic acquisition sources. Data starts collecting after deployment; reports can be delayed, and blockers or privacy settings may prevent some visits from being counted.
-
-Google Analytics uses cookies and sends visitor data to Google. Review applicable privacy and consent requirements before publishing; the site does not currently provide a consent banner.
+To enable Google Analytics in production, set `analytics_measurement_id` in `_config.yml` to the measurement ID for this site. The fork does not inherit the upstream tracking ID.

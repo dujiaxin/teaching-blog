@@ -1,3 +1,4 @@
+const journalTools = document.querySelector(".journal-tools");
 const filterButtons = document.querySelectorAll(".filter-button");
 const searchInput = document.querySelector("#article-search");
 const postCards = [...document.querySelectorAll(".post-card")];
@@ -36,3 +37,6 @@ for (const button of filterButtons) {
 }
 
 searchInput.addEventListener("input", updateArticles);
+
+updateArticles();
+journalTools.hidden = postCards.length === 0;

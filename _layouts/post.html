@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if page.description %}<meta name="description" content="{{ page.description | escape }}">{% endif %}
     <title>{{ page.title | escape }} — Fieldnotes</title>
     <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}">
     {% include analytics.html %}
@@ -13,7 +14,7 @@
       <nav aria-label="Main navigation">
         <a href="{{ '/#articles' | relative_url }}">Articles</a>
         <a href="{{ '/#about' | relative_url }}">About</a>
-        <a class="nav-github" href="https://github.com/dujiaxin-lab/teaching-blog">View on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="nav-github" href="{{ site.github.repository_url | default: site.repository_url | escape }}">View on GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
     <main class="article-page">
@@ -25,7 +26,7 @@
     <footer class="site-footer">
       <a class="wordmark" href="{{ '/' | relative_url }}"><span class="wordmark-icon" aria-hidden="true">f.</span> fieldnotes</a>
       <span>Ideas for curious minds.</span>
-      <a href="https://github.com/dujiaxin-lab/teaching-blog">Open source on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="{{ site.github.repository_url | default: site.repository_url | escape }}">Open source on GitHub <span aria-hidden="true">↗</span></a>
     </footer>
   </body>
 </html>
