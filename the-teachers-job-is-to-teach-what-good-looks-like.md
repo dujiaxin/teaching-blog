@@ -1,8 +1,17 @@
+---
+layout: post
+title: The Teacher's Job Is to Teach What Good Looks Like
+permalink: /the-teachers-job-is-to-teach-what-good-looks-like/
+topic: ai
+description: How teachers can help students recognize quality through standards, rubrics, and specification in the age of AI.
+keywords: artificial intelligence education teaching standards rubrics specification data science assessment
+---
+
 # The Teacher's Job Is to Teach What Good Looks Like
 
-*Jiaxin Du | December 13, 2026
+*Jiaxin Du · December 13, 2026*
 
-Following up on my previous two posts, [How Do We Know If an AI Model Is Actually Good?](https://dujiaxin.github.io/teaching-blog/how-do-we-know-if-an-ai-model-is-good.html) and [When AI Can Solve the Problem, What Should We Teach?](https://dujiaxin.github.io/teaching-blog/when-ai-can-solve-the-problem.html), I want to explore another question: What is the teacher's job in the age of AI?
+Following up on my previous two posts, [How Do We Know If an AI Model Is Actually Good?]({{ '/how-do-we-know-if-an-ai-model-is-good/' | relative_url }}) and [When AI Can Solve the Problem, What Should We Teach?]({{ '/when-ai-can-solve-the-problem/' | relative_url }}), I want to explore another question: What is the teacher's job in the age of AI?
 
 I would argue that one of our most important responsibilities is to teach students what is good and what is bad.
 

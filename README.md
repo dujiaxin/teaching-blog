@@ -30,4 +30,4 @@ Articles are ordinary Markdown with YAML metadata, which many publishing tools s
 
 ## Analytics
 
-To enable Google Analytics in production, set `analytics_measurement_id` in `_config.yml` to the measurement ID for this site. The fork does not inherit the upstream tracking ID.
+To enable Google Analytics in production, set `analytics_measurement_id` in `_config.yml` to the measurement ID for this site. The production homepage and article pages use the Fieldnotes GA4 web stream. Local previews omit the tag.
